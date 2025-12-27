@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Practice – One Question a Day</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6148279118692182"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <div class="logo-circle">DP</div>
+          <div class="brand-text">
+            <h1>Daily Practice</h1>
+            <p class="tagline">One friendly question every day to keep your brain in shape.</p>
+          </div>
+        </div>
+        <div class="streak-pill" id="streak-pill" aria-live="polite">
+          <span class="streak-emoji" aria-hidden="true">🔥</span>
+          <span class="streak-label">Streak:</span>
+          <span class="streak-value" id="streak-count">0</span>
+          <span class="streak-unit">day(s)</span>
+        </div>
+      </header>
+
+      <main class="main-layout">
+        <!-- Daily question card -->
+        <section class="card question-card" aria-labelledby="question-title">
+          <h2 id="question-title">Todays Practice Question</h2>
+          <p id="question-text" class="question-text">
+            <!-- Filled by JavaScript with todays question -->
+          </p>
+
+          <form id="answer-form" class="answer-form">
+            <label for="answer-input" class="sr-only">Your answer</label>
+            <input
+              id="answer-input"
+              class="answer-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Type your answer here"
+              required
+            />
+            <button type="submit" id="check-button" class="primary-button">
+              Check Answer &amp; Reveal
+            </button>
+          </form>
+
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+
+          <!-- Explanation card (shown after checking) -->
+          <div id="explanation-card" class="card explanation-card" hidden>
+            <h3>Explanation</h3>
+            <p id="explanation-text"></p>
+          </div>
+        </section>
+
+        <!-- Right-side helpful tips / meta info -->
+        <aside class="card tips-card">
+          <h2>Build a Daily Learning Habit</h2>
+          <ul>
+            <li>Answer the question once a day  small steps add up.</li>
+            <li>Try to keep your streak going  dont break the chain!</li>
+            <li>Focus on understanding the explanation, not just the score.</li>
+          </ul>
+
+          <!-- Commented-out ad placeholder: daily practice sidebar -->
+          <!--
+          <div class="ad-placeholder">
+            Google AdSense ad could go here (sidebar).
+
+            Example (keep this commented out until you actually add ads):
+
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXX"
+                 data-ad-slot="YYYYYYYYYY"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+              (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+          </div>
+          -->
+        </aside>
+      </main>
+
+
+      <footer class="app-footer">
+        <p>
+          Built for students who want a simple, friendly way to get a little smarter every day.
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
